@@ -1,12 +1,13 @@
 # Guías
 
-## Configurar
-1. Instalar Java 17+.
-2. Clonar el repo y abrir en IntelliJ IDEA.
+## Ejecutar JAR
+java -jar out/artifacts/*/*.jar
 
-## Ejecutar desde IDE
-Run ▶ en `Main`.
+## Flujo de ramas
+- feature/<nombre> → develop (merge --no-ff, sin borrar).
+- develop → master para releases.
+- Tags: v1.0, v1.0.1, …
 
-## Generar y ejecutar JAR
-- IntelliJ: **Build → Build Artifacts → Build**.
-- Ejecutar:
+## Carpeta db/
+- `db/` no sube datos (tiene `.gitignore`).
+- La app crea CSV por defecto si faltan.
